@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guda Likhitha — Software Developer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- signal trace rail -->
+<div class="trace-rail" aria-hidden="true">
+  <svg class="trace-line" viewBox="0 0 40 1000" preserveAspectRatio="none">
+    <path d="M20,0 L20,1000" />
+  </svg>
+  <div class="trace-node" data-node="hero"><span></span></div>
+  <div class="trace-node" data-node="about"><span></span></div>
+  <div class="trace-node" data-node="skills"><span></span></div>
+  <div class="trace-node" data-node="experience"><span></span></div>
+  <div class="trace-node" data-node="projects"><span></span></div>
+  <div class="trace-node" data-node="education"><span></span></div>
+  <div class="trace-node" data-node="contact"><span></span></div>
+</div>
+
+<nav class="topnav">
+  <span class="logo">GL<span class="logo-dot">.</span></span>
+  <div class="nav-links">
+    <a href="#about">about</a>
+    <a href="#skills">skills</a>
+    <a href="#experience">experience</a>
+    <a href="#projects">projects</a>
+    <a href="#education">education</a>
+    <a href="#contact">contact</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero" class="section hero">
+    <div class="hero-inner">
+      <p class="mono eyebrow">// entry-level software developer</p>
+      <h1 class="display hero-title">Guda Likhitha</h1>
+      <p class="hero-sub">Building things that run — from ESP32 boards to
+        deep learning models — with Python at the core.</p>
+
+      <div class="terminal" role="img" aria-label="terminal window showing focus areas">
+        <div class="terminal-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="terminal-title mono">likhitha@dev — zsh</span>
+        </div>
+        <div class="terminal-body mono">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="out">B.Tech ECE student · Python &amp; SQL builder · IoT tinkerer</p>
+          <p><span class="prompt">$</span> cat focus.txt</p>
+          <p class="out">Deep Learning &middot; Django &middot; React &middot; Embedded Systems</p>
+          <p><span class="prompt">$</span> <span class="cursor">&nbsp;</span></p>
+        </div>
+      </div>
+
+      <div class="hero-links">
+        <a class="btn btn-primary" href="mailto:likhithaguda@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Guda-Likhitha" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/guda-likhitha-316774277/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://www.hackerrank.com/profile/likhithaguda" target="_blank" rel="noopener">HackerRank</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <p class="mono section-tag">01 · about</p>
+    <h2 class="display section-title">From circuits to code</h2>
+    <p class="about-text">
+      I'm an aspiring software developer with a foundation in Python and SQL,
+      currently completing my B.Tech in Electronics &amp; Communication Engineering.
+      I like taking a problem apart until it's small enough to solve — whether that's
+      wiring an ESP32 for home automation or training a CNN‑BiLSTM model to read
+      water quality data. I'm looking for an entry‑level role where I can keep building
+      real things and keep learning fast.
+    </p>
+    <div class="stat-row">
+      <div class="stat"><span class="stat-num mono">8.8</span><span class="stat-label">CGPA</span></div>
+      <div class="stat"><span class="stat-num mono">4+</span><span class="stat-label">languages</span></div>
+      <div class="stat"><span class="stat-num mono">#16</span><span class="stat-label">hackathon rank</span></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <p class="mono section-tag">02 · skills</p>
+    <h2 class="display section-title">Toolkit</h2>
+
+    <div class="skill-board">
+      <div class="skill-block">
+        <h3 class="mono skill-head">languages</h3>
+        <div class="chip-row">
+          <span class="chip">Python</span><span class="chip">SQL</span>
+          <span class="chip">C</span><span class="chip">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3 class="mono skill-head">web</h3>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">CSS</span>
+          <span class="chip">React.js</span><span class="chip">Web Architecture</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3 class="mono skill-head">framework</h3>
+        <div class="chip-row">
+          <span class="chip">Django</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3 class="mono skill-head">foundations</h3>
+        <div class="chip-row">
+          <span class="chip">OOP</span><span class="chip">File Handling</span>
+          <span class="chip">Exception Handling</span><span class="chip">Networking</span>
+          <span class="chip">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <p class="mono section-tag">03 · experience</p>
+    <h2 class="display section-title">Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>IoT Intern</h3>
+        <span class="mono entry-date">Sep 2025 – Oct 2025</span>
+      </div>
+      <p class="entry-org">Emertxe Technologies</p>
+      <ul class="entry-list">
+        <li>Improved system efficiency by implementing automation features through simulation and integration.</li>
+        <li>Presented results using Python and ESP32.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <p class="mono section-tag">04 · projects</p>
+    <h2 class="display section-title">Selected projects</h2>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <h3>Water Quality Prediction — CNN + BiLSTM</h3>
+        <p>A hybrid deep learning framework combining CNN and BiLSTM layers to
+          predict the Water Quality Index from environmental data — covering
+          preprocessing, feature extraction, training, and accuracy evaluation.</p>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">TensorFlow/Keras</span><span class="tag">Deep Learning</span>
+        </div>
+        <a class="project-link mono" href="https://github.com/Guda-Likhitha/Water-Quality-Prediction-using-CNN-and-BiLSTM" target="_blank" rel="noopener">view repo →</a>
+      </article>
+
+      <article class="project-card">
+        <h3>AI-Based Support Ticket Classification</h3>
+        <p>A Python system that automatically categorizes customer support
+          issues and assigns priority using keyword-based logic, built with a
+          scalable structure for future AI/GenAI integration.</p>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">NLP-lite</span><span class="tag">Automation</span>
+        </div>
+        <a class="project-link mono" href="https://github.com/Guda-Likhitha/AI-Support-Ticket-Classification" target="_blank" rel="noopener">view repo →</a>
+      </article>
+
+      <article class="project-card">
+        <h3>Basic Web Server in Python</h3>
+        <p>A from-scratch HTTP server that handles requests and responses and
+          serves static pages — built to understand client-server
+          communication and web architecture fundamentals.</p>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">Sockets</span><span class="tag">HTML</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>IoT Home Automation</h3>
+        <p>A simulated home automation system built with PICSimLab and Blynk,
+          connecting an ESP32 to app-based controls for real-time device
+          switching.</p>
+        <div class="tag-row">
+          <span class="tag">ESP32</span><span class="tag">Blynk</span><span class="tag">PICSimLab</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>BMW Clone Website</h3>
+        <p>A responsive, modern recreation of the official BMW website UI,
+          focused on layout precision and clean front-end structure.</p>
+        <div class="tag-row">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <a class="project-link mono" href="https://github.com/Guda-Likhitha/BMW-clone-" target="_blank" rel="noopener">view repo →</a>
+      </article>
+
+      <article class="project-card">
+        <h3>Spotify Clone</h3>
+        <p>A front-end recreation of Spotify's interface, exploring layout,
+          player controls, and responsive component design.</p>
+        <div class="tag-row">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <a class="project-link mono" href="https://github.com/Guda-Likhitha/spotify-clone" target="_blank" rel="noopener">view repo →</a>
+      </article>
+
+      <article class="project-card project-card-mini">
+        <h3>Mini Projects</h3>
+        <p>Four small Python builds for practicing logic and I/O: a to-do
+          list, a contacts book app, a calculator, and rock-paper-scissors.</p>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">CLI</span>
+        </div>
+        <a class="project-link mono" href="https://github.com/Guda-Likhitha/CodSoft_-python_-programs" target="_blank" rel="noopener">view repo →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <p class="mono section-tag">05 · education</p>
+    <h2 class="display section-title">Education &amp; certifications</h2>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="mono tl-date">2022 – present</span>
+        <div>
+          <h3>Vijay Rural Engineering College</h3>
+          <p>Bachelor of Technology, Electronics &amp; Communication Engineering — CGPA 8.8</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="mono tl-date">2020 – 2022</span>
+        <div>
+          <h3>Jawahar Navodaya Vidyalaya</h3>
+          <p>Intermediate Education — 86%</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="mono tl-date">2019 – 2020</span>
+        <div>
+          <h3>Jawahar Navodaya Vidyalaya, CBSE</h3>
+          <p>Class X — 94%</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="badge-row">
+      <div class="badge">
+        <span class="badge-label mono">certification</span>
+        <p>Joy of Computing using Python — NPTEL</p>
+      </div>
+      <div class="badge">
+        <span class="badge-label mono">achievement</span>
+        <p>16th Rank, Hackathon (Python) — Top Brains, JSpiders, May 2026</p>
+      </div>
+      <div class="badge">
+        <span class="badge-label mono">workshop</span>
+        <p>Soft Skills Workshop — Mahindra Pride Classroom, Oct 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <p class="mono section-tag">06 · contact</p>
+    <h2 class="display section-title">Let's build something</h2>
+    <p class="about-text">
+      Open to entry-level software development roles. Reach out and I'll get
+      back to you.
+    </p>
+
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:likhithaguda@gmail.com">
+        <span class="mono contact-label">email</span>
+        <span>likhithaguda@gmail.com</span>
+      </a>
+      <a class="contact-card" href="tel:+917993393304">
+        <span class="mono contact-label">phone</span>
+        <span>+91 79933 93304</span>
+      </a>
+      <a class="contact-card" href="https://github.com/Guda-Likhitha" target="_blank" rel="noopener">
+        <span class="mono contact-label">github</span>
+        <span>github.com/Guda-Likhitha</span>
+      </a>
+      <a class="contact-card" href="https://www.linkedin.com/in/guda-likhitha-316774277/" target="_blank" rel="noopener">
+        <span class="mono contact-label">linkedin</span>
+        <span>in/guda-likhitha</span>
+      </a>
+      <a class="contact-card" href="https://www.hackerrank.com/profile/likhithaguda" target="_blank" rel="noopener">
+        <span class="mono contact-label">hackerrank</span>
+        <span>@likhithaguda</span>
+      </a>
+      <a class="contact-card" href="https://www.google.com/maps/place/Hyderabad" target="_blank" rel="noopener">
+        <span class="mono contact-label">location</span>
+        <span>Hyderabad, India</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer mono">
+    <span>© 2026 Guda Likhitha</span>
+    <span>built with HTML · CSS · JS</span>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
